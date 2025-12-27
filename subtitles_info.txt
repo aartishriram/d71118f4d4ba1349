@@ -1,0 +1,26 @@
+# Subtitles for [Toonworld4all] Dragon Ball Super Ep.23 BD 1080p x265 10bit Multi Audio ESubs
+
+Language: eng
+Title: Signs & Songs (Dub)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/d9847f6222e46597_eng_0.ass
+Filename: d9847f6222e46597_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Closed Captions (Dub)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/9e718103ab3f0609_eng_1.ass
+Filename: 9e718103ab3f0609_eng_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Crunchyroll (RH)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/8dbc312d309e962c_eng_2.ass
+Filename: 8dbc312d309e962c_eng_2.ass
+
+--------------------------------------------------------------------------------
+
